@@ -1,0 +1,7 @@
+-- CreateTable
+CREATE TABLE `Vehicle` (
+    `id` INTEGER NOT NULL AUTO_INCREMENT,
+    `vin` INTEGER NOT NULL,
+
+    PRIMARY KEY (`id`)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
